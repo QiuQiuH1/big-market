@@ -1,0 +1,12 @@
+25-12-27.19:15:18.437 [main            ] INFO  Application            - Starting Application using Java 1.8.0_472 on QiuQiu with PID 14028 (F:\code\Big-market1.0\Big-market1.0-app\target\classes started by 28908 in F:\code\Big-market1.0)
+25-12-27.19:15:18.439 [main            ] INFO  Application            - The following 1 profile is active: "dev"
+25-12-27.19:15:18.935 [main            ] WARN  ClassPathMapperScanner - No MyBatis mapper was found in '[cn.hq]' package. Please check your configuration.
+25-12-27.19:15:19.259 [main            ] INFO  TomcatWebServer        - Tomcat initialized with port(s): 8091 (http)
+25-12-27.19:15:19.266 [main            ] INFO  Http11NioProtocol      - Initializing ProtocolHandler ["http-nio-8091"]
+25-12-27.19:15:19.266 [main            ] INFO  StandardService        - Starting service [Tomcat]
+25-12-27.19:15:19.266 [main            ] INFO  StandardEngine         - Starting Servlet engine: [Apache Tomcat/9.0.75]
+25-12-27.19:15:19.360 [main            ] INFO  [/]                    - Initializing Spring embedded WebApplicationContext
+25-12-27.19:15:19.360 [main            ] INFO  ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 881 ms
+25-12-27.19:15:19.753 [main            ] INFO  Http11NioProtocol      - Starting ProtocolHandler ["http-nio-8091"]
+25-12-27.19:15:19.765 [main            ] INFO  TomcatWebServer        - Tomcat started on port(s): 8091 (http) with context path ''
+25-12-27.19:15:19.800 [main            ] INFO  Application            - Started Application in 1.84 seconds (JVM running for 2.793)
