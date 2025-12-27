@@ -1,0 +1,1 @@
+docker stop Big-market1.0

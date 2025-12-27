@@ -1,0 +1,1 @@
+package cn.hq.infrastructure.gateway.adapter;
